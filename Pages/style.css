@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.5s ease-in-out;
+}
+body{
+    background-color: whitesmoke;
+}
+/* Navbar */
+nav{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    cursor: pointer;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background-color: white;
+    box-shadow: 0 2px 5px rgb(41, 41, 41);
+}
+nav > .logo{
+    margin-left: 50px;
+}
+nav > .logo > img{
+    width: 6vw;
+}
+nav > .page{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 80px;
+    margin-right: 50px;
+}
+nav > .page > .link > ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+nav > .page > .link > ul > li > a{
+    color: black;
+    text-decoration: none;
+    font-family: "Josefin Sans",sans-serif;
+}
+nav > .page > .link > ul > li > a:hover{
+    color: rgb(244, 122, 0);
+}
+nav > .page > .btn > button{
+    width: 7vw;
+    height: 4vh;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px ;
+    font-family: "Josefin Sans",sans-serif;
+    font-size: 1.1rem;
+    background: linear-gradient(to right, rgb(184, 74, 6), rgb(244, 122, 0), rgb(244, 122, 0));
+    transition: all 1s ease-in-out;
+}
+nav > .page > .btn > button:hover{
+    background: linear-gradient(to right, rgb(244, 122, 0), rgb(244, 122, 0), rgb(184, 74, 6));
+    transform: scale(1.1);
+}
+
+/* Hero section */
+main{
+    width: 100%;
+    height: 78vh;
+    background-color: rgb(246, 207, 178);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+main > .m-cont{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+main > .m-cont > p{
+    font-family: "SFMono-Regular,Menlo,Monaco,Consolas","Liberation Mono","Courier New",monospace;
+    font-size: 1.1rem;
+    color: rgb(244, 122, 0);
+    font-weight: bolder;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+    margin-right: 12vh;
+    margin-bottom: 5vh;
+     animation-duration: 1s;
+}
+main > .m-cont > .p{
+    font-family: "SFMono-Regular,Menlo,Monaco,Consolas","Liberation Mono","Courier New",monospace;
+    font-size: 1.2rem;
+    color: rgb(244, 122, 0);
+    font-weight: bolder;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+    margin-right: 44vh;
+}
+main > .m-cont > h1{
+    font-size: 4rem;
+    font-family: "Josefin Sans",sans-serif;
+    animation-duration: 0.5s;
+}
+main > .m-img{
+    width: 50%;
+    height: 100%;
+}
+main > .m-cont > button{
+    width: 10vw;
+    height: 6vh;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px ;
+    font-family: "Josefin Sans",sans-serif;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    background: linear-gradient(to right,rgb(244, 122, 0));
+    transition: all 1s ease-in-out;
+    margin-right: 55vh;
+     animation-duration: 1.5s;
+}
+main > .m-cont > button:hover{
+    background: linear-gradient(to right,black);
+    transform: scale(1.1);
+    font-weight: bolder;
+}
+main > .m-img > img{
+    width: 100%;
+    height: 100%;
+}
+
+/* Services section */
+section{
+    width: 100%;
+    height: 50vh;
+    margin-top: 22vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+section > .s-con{
+    width: 80%;
+    height: 20vh;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20ch;
+    padding-right: 20ch;
+}
+section > .s-con > h1{
+    font-size: 6ch;
+    font-family: "Josefin Sans",sans-serif;
+    text-shadow: 0 0 10px rgb(77, 77, 77);
+}
+section > .s-con > p{
+    font-size: 2ch;
+    font-family: "Roboto",sans-serif;
+}
+section > .card{
+    width: 90%;
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+section > .card > .box{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    padding: 30px;
+    border-radius: 12px;    
+    cursor: pointer;
+    padding-left:60px ;
+    border: 1px solid black ;
+    box-shadow: 0 0 10px rgb(135, 135, 135);
+}
+section > .card > .box:hover{
+    transform: scale(1.1);
+}
+section > .card > .box > i{
+    font-size: 6ch;
+    color: rgb(244, 122, 0);
+    margin-bottom: 15px;
+}
+section > .card > .box > h2{
+    font-size: 3ch;
+    font-family: "Josefin Sans",sans-serif;
+    margin-bottom: 10px;
+}
+section > .card > .box > h2:hover{
+    color: rgb(244, 122, 0);
+    transform: scale(1.05);
+}
+section > .card > .box > p{
+    font-family: "Roboto",sans-serif;
+    margin-bottom: 20px;
+}
+section > .card > .box > .p{
+    font-family: "Roboto",sans-serif;
+    text-decoration: solid underline;
+    font-size: 2.5ch;
+    font-weight: bold;
+}
+section > .card > .box > .p:hover{ 
+    color: rgb(244, 122, 0);
+    transform: scaleX(1.1);
+}
+
+/* Philosophy */
+.ph{
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(246, 207, 178);
+    display: flex;
+    align-items: center;
+    justify-content:flex-end;
+    margin-top: 20vh;
+}
+.ph > .ph-img{
+    width:45%;
+    height: 100%;
+}
+.ph > .ph-img > img{
+    width: 100%;
+    height: 100%;
+}
+.ph > .ph-con{
+    width: 50%;
+    height: 100%;
+    background-color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.ph > .ph-con > h1{
+    margin: 10vh 0 5vh 0;
+    line-height: 80px;
+    font-weight: bolder;
+    font-family: "Josefin Sans",sans-serif;
+    font-size: 7ch;
+}
+.ph > .ph-con > p{
+    width: 50vh;
+    margin-bottom: 2vh;
+    font-size: 1.1rem;
+    font-family: "Roboto",sans-serif;
+    color: gray;
+    text-align: justify;
+}
+.ph > .ph-con > h5{
+    font-size: 3ch;
+    font-weight: bold;
+    font-family: "Roboto",sans-serif;
+    margin-bottom: 5vh;
+}
+.ph > .ph-con > h2{
+    font-size: 5ch;
+    font-family: "Josefin Sans",sans-serif;
+}
+
+/* process */
+.pr{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://preview.colorlib.com/theme/thestartup/assets/img/gallery/section-bg1.jpg);
+    position: center center;
+    background-position: center center center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-top: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 50px;
+} 
+.pr > .pr-con{
+    width: 35%;
+    height: 30%;
+    background-color: whitesmoke;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.pr > .pr-con > h3{
+    font-size: 3ch;
+    margin-bottom: 20px;
+}
+
+footer{
+    width: 100%;
+    height: 7vh;
+    background-color: black;
+    color: rgb(173, 125, 4);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 3ch;
+}
